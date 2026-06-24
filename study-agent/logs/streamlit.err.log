@@ -1,0 +1,51 @@
+2026-06-24 23:22:42.217 No ASGI app assignments found in E:\Agent-Project\study-agent\app.py
+2026-06-24 23:22:42.887 Filtered 144 packages down to 1 candidates for component scanning
+2026-06-24 23:22:42.889 Scanning 1 candidate packages for component manifests using 1 worker threads
+2026-06-24 23:22:42.962 Found 0 component manifests total
+2026-06-24 23:22:42.962 No asset roots to watch
+2026-06-24 23:22:42.970 File watching not started
+2026-06-24 23:22:42.970 Starting new event loop for server
+2026-06-24 23:22:43.004 Starting server...
+2026-06-24 23:22:43.885 Starting uvicorn server on 0.0.0.0:8501
+2026-06-24 23:22:44.452 Runtime state: RuntimeState.INITIAL -> RuntimeState.NO_SESSIONS_CONNECTED
+2026-06-24 23:22:44.458 Uvicorn server started on 0.0.0.0:8501
+2026-06-24 23:22:45.078 Did not auto detect external IP.
+Please go to https://docs.streamlit.io/ for debugging hints.
+2026-06-24 23:22:45.112 Setting up signal handler
+2026-06-24 23:22:45.666 No singleton. Registering one.
+2026-06-24 23:22:45.666 Watcher created for E:\Agent-Project\study-agent\app.py
+2026-06-24 23:22:45.666 AppSession initialized (id=3cf70518-1c6a-4df1-b06f-8aa7ad5ce19d)
+2026-06-24 23:22:45.666 Created new session for client 3044913634320. Session ID: 3cf70518-1c6a-4df1-b06f-8aa7ad5ce19d
+2026-06-24 23:22:45.666 Runtime state: RuntimeState.NO_SESSIONS_CONNECTED -> RuntimeState.ONE_OR_MORE_SESSIONS_CONNECTED
+2026-06-24 23:22:45.666 Beginning script thread
+2026-06-24 23:22:45.666 Running script
+2026-06-24 23:22:45.666 Disconnecting files for session with ID 3cf70518-1c6a-4df1-b06f-8aa7ad5ce19d
+2026-06-24 23:22:45.673 Sessions still active: dict_keys([])
+2026-06-24 23:22:45.673 Files: 0; Sessions with files: 0
+2026-06-24 23:22:45.676 Watcher created for E:\Agent-Project\study-agent\app.py
+2026-06-24 23:22:45.679 AppSession initialized (id=e77e7d22-1a60-4d8c-afff-f347da8eabcd)
+2026-06-24 23:22:45.679 Created new session for client 3044913977952. Session ID: e77e7d22-1a60-4d8c-afff-f347da8eabcd
+2026-06-24 23:22:45.680 Runtime state: RuntimeState.ONE_OR_MORE_SESSIONS_CONNECTED -> RuntimeState.ONE_OR_MORE_SESSIONS_CONNECTED
+2026-06-24 23:22:45.683 Beginning script thread
+2026-06-24 23:22:45.683 Running script
+2026-06-24 23:22:45.683 Disconnecting files for session with ID e77e7d22-1a60-4d8c-afff-f347da8eabcd
+2026-06-24 23:22:45.685 Sessions still active: dict_keys([])
+2026-06-24 23:22:45.685 Files: 0; Sessions with files: 0
+2026-06-24 23:22:45.697 Ignoring changed path E:\Agent-Project\study-agent\.venv\Lib\site-packages\streamlit\runtime\__pycache__\parallel_coordinator.cpython-312.pyc.3044917758032.
+Watched_paths: {'E:\\Agent-Project\\study-agent\\app.py': WatchedPath(content_hash='aae265a9814da7299832f76a23bbbd88', modification_time=1782334468.597478, on_changed=<blinker.base.Signal object at 0x000002C4F2FEFB90>)}
+2026-06-24 23:22:45.700 Ignoring changed path E:\Agent-Project\study-agent\.venv\Lib\site-packages\streamlit\runtime\__pycache__\parallel_coordinator.cpython-312.pyc.3044917758032.
+Watched_paths: {'E:\\Agent-Project\\study-agent\\app.py': WatchedPath(content_hash='aae265a9814da7299832f76a23bbbd88', modification_time=1782334468.597478, on_changed=<blinker.base.Signal object at 0x000002C4F2FEFB90>)}
+2026-06-24 23:22:45.711 Move event: src E:\Agent-Project\study-agent\.venv\Lib\site-packages\streamlit\runtime\__pycache__\parallel_coordinator.cpython-312.pyc.3044917758032; dest E:\Agent-Project\study-agent\.venv\Lib\site-packages\streamlit\runtime\__pycache__\parallel_coordinator.cpython-312.pyc
+2026-06-24 23:22:45.758 Ignoring changed path E:\Agent-Project\study-agent\.venv\Lib\site-packages\streamlit\runtime\__pycache__\parallel_coordinator.cpython-312.pyc.
+Watched_paths: {'E:\\Agent-Project\\study-agent\\app.py': WatchedPath(content_hash='aae265a9814da7299832f76a23bbbd88', modification_time=1782334468.597478, on_changed=<blinker.base.Signal object at 0x000002C4F2FEFB90>)}
+2026-06-24 23:22:45.761 Ignoring changed path E:\Agent-Project\study-agent\.venv\Lib\site-packages\streamlit\runtime\__pycache__.
+Watched_paths: {'E:\\Agent-Project\\study-agent\\app.py': WatchedPath(content_hash='aae265a9814da7299832f76a23bbbd88', modification_time=1782334468.597478, on_changed=<blinker.base.Signal object at 0x000002C4F2FEFB90>)}
+2026-06-24 23:22:45.778 Ignoring changed path E:\Agent-Project\study-agent\.venv\Lib\site-packages\streamlit\runtime\scriptrunner\__pycache__\magic_funcs.cpython-312.pyc.3044917872224.
+Watched_paths: {'E:\\Agent-Project\\study-agent\\app.py': WatchedPath(content_hash='aae265a9814da7299832f76a23bbbd88', modification_time=1782334468.597478, on_changed=<blinker.base.Signal object at 0x000002C4F2FEFB90>)}
+2026-06-24 23:22:45.781 Ignoring changed path E:\Agent-Project\study-agent\.venv\Lib\site-packages\streamlit\runtime\scriptrunner\__pycache__\magic_funcs.cpython-312.pyc.3044917872224.
+Watched_paths: {'E:\\Agent-Project\\study-agent\\app.py': WatchedPath(content_hash='aae265a9814da7299832f76a23bbbd88', modification_time=1782334468.597478, on_changed=<blinker.base.Signal object at 0x000002C4F2FEFB90>)}
+2026-06-24 23:22:45.782 Move event: src E:\Agent-Project\study-agent\.venv\Lib\site-packages\streamlit\runtime\scriptrunner\__pycache__\magic_funcs.cpython-312.pyc.3044917872224; dest E:\Agent-Project\study-agent\.venv\Lib\site-packages\streamlit\runtime\scriptrunner\__pycache__\magic_funcs.cpython-312.pyc
+2026-06-24 23:22:45.782 Ignoring changed path E:\Agent-Project\study-agent\.venv\Lib\site-packages\streamlit\runtime\scriptrunner\__pycache__\magic_funcs.cpython-312.pyc.
+Watched_paths: {'E:\\Agent-Project\\study-agent\\app.py': WatchedPath(content_hash='aae265a9814da7299832f76a23bbbd88', modification_time=1782334468.597478, on_changed=<blinker.base.Signal object at 0x000002C4F2FEFB90>)}
+2026-06-24 23:22:45.782 Ignoring changed path E:\Agent-Project\study-agent\.venv\Lib\site-packages\streamlit\runtime\scriptrunner\__pycache__.
+Watched_paths: {'E:\\Agent-Project\\study-agent\\app.py': WatchedPath(content_hash='aae265a9814da7299832f76a23bbbd88', modification_time=1782334468.597478, on_changed=<blinker.base.Signal object at 0x000002C4F2FEFB90>)}
